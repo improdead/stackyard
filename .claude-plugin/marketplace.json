@@ -1,0 +1,14 @@
+{
+  "name": "stackyard",
+  "owner": {
+    "name": "improdead"
+  },
+  "description": "Isometric maps of what a system is made of and what talks to what.",
+  "plugins": [
+    {
+      "name": "stackyard",
+      "source": "./",
+      "description": "Isometric maps of what a system is made of and what talks to what."
+    }
+  ]
+}

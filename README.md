@@ -3,6 +3,10 @@
 Your stack, laid out in a yard. Isometric maps of what a system is made of and
 what talks to what. A skill for Claude Code and Cursor.
 
+```bash
+npx skills add improdead/stackyard -g -y
+```
+
 ![A small booking app, drawn as a stackyard](examples/pictures/infra-map.png)
 
 That one was drawn from a [docker-compose file](examples/infra-map/docker-compose.yml).
@@ -14,21 +18,33 @@ Everything in these pictures is made up.
 
 ## Install
 
+**One command**, for Claude Code and Cursor. It asks nothing:
+
 ```bash
-git clone https://github.com/improdead/stackyard.git ~/.claude/skills/stackyard
+npx skills add improdead/stackyard -g -y
 ```
 
-Claude Code picks it up from there. Cursor's docs say it reads the same folder.
+**Or inside Claude Code**, with nothing else needed:
+
+```
+/plugin install stackyard --marketplace improdead/stackyard
+```
+
+**Or ask your agent**: "Install the skill from github.com/improdead/stackyard".
+
+Then start a new session. Drawing needs Node 22 or newer and Chrome; there is
+nothing else to set up and no key to add.
+
+To update, run `npx skills update stackyard -g`. To remove it, run
+`npx skills remove stackyard -g`.
 
 ## Use
 
-Type `/stackyard`, or just ask:
+Type `/stackyard` (`/stackyard:stackyard` if you used the plugin), or just ask:
 
 > Make a map of what we run on, from this docker-compose file.
 
 ## Draw by hand
-
-The scripts need Node 22 and Chrome, and install nothing.
 
 ```bash
 cd ~/.claude/skills/stackyard
